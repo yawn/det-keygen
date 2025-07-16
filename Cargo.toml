@@ -24,3 +24,4 @@ serde_json = "1.0"
 [features]
 default = ["ring"]
 ring = ["dep:ring"]
+ring-wasm = ["ring/wasm32_unknown_unknown_js"]
